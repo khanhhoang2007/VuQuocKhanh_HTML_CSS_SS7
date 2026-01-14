@@ -1,0 +1,18 @@
+.banner {
+  width: 100%;
+  height: 150px;
+  background-color: #1efbff;
+  color: black;
+  text-align: center;
+  border: 1px solid black;
+}
+
+.banner h1 {
+  margin: 0;
+  line-height: 100px;
+}
+
+.banner p {
+  margin: 0;
+  line-height: 0;
+}

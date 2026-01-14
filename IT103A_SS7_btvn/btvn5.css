@@ -1,0 +1,53 @@
+* {
+  font-family: cursive;
+  background-color: #f4f6f8;
+}
+.card {
+  width: 260px;
+  background-color: #ffffff;
+  border-radius: 8%;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+.card-head {
+  background-color: aqua;
+  position: relative;
+  padding: 16px;
+  text-align: center;
+}
+.title {
+  background-color: aqua;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+p {
+  background-color: #ffffff;
+  padding: 5px;
+  margin: 0;
+}
+strong {
+  background-color: #ffffff;
+  color: rgb(129, 204, 15);
+}
+.hot {
+  color: #ffffff;
+  background-color: red;
+  border-radius: 20px;
+  padding: 4px;
+  position: relative;
+  left: 105px;
+  bottom: 39px;
+}
+button {
+  background-color: #00d9ff;
+  height: 40px;
+  width: 200px;
+  padding: 10px 20px;
+  border: aqua;
+  border-radius: 30px;
+  margin: 0;
+  text-align: center;
+}
